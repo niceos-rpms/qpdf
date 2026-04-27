@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://qpdf.sourceforge.io/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR Artistic-2.0"
+          }
+        }
+      ],
+      "name": "qpdf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "qpdf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "11.10.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "decd17c980da0b6ff1ead7dcd3eccf8f0f4dac1fae56a47b61754cb3a5f20853"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bfa9e08341e50c015a699219895c2621a906319643bdc0b137bd37a635ea26e4"
+        }
+      ],
+      "purl": "pkg:rpm/qpdf@11.10.1-1",
+      "type": "library",
+      "version": "11.10.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "defca435cf57d26f8a0619864841aa21f5469fddc6eb5662f62d8443021c069d"
+        }
+      ],
+      "name": "qpdf-11.10.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qpdf-11.10.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3fca7059d994d8dc9a11aefad6a6913e9ca98332f493d41e8e6b7ab29c9d2140"
+        }
+      ],
+      "name": "qpdf-11.10.1-doc.zip",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1-doc.zip"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qpdf-11.10.1-doc.zip"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c16c6866570e9ab52690a1b8694d6b50f0ff5051c22d2f5aed9890fd9d6feb8c"
+        }
+      ],
+      "name": "qpdf-relax.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/qpdf/raw/rawhide/f/qpdf-relax.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qpdf-relax.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://qpdf.sourceforge.io/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR Artistic-2.0"
+          }
+        }
+      ],
+      "name": "qpdf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "qpdf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "11.10.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "decd17c980da0b6ff1ead7dcd3eccf8f0f4dac1fae56a47b61754cb3a5f20853"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bfa9e08341e50c015a699219895c2621a906319643bdc0b137bd37a635ea26e4"
+        }
+      ],
+      "purl": "pkg:rpm/qpdf@11.10.1-1",
+      "type": "library",
+      "version": "11.10.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

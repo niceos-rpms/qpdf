@@ -1,0 +1,150 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:qpdf:qpdf:*:*:*:*:*:*:*:*",
+      "reason": "github qpdf/qpdf"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc",
+      "gcc-c++",
+      "gnutls-devel",
+      "libjpeg-turbo-devel",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Cwd)",
+      "perl(Digest::MD5)",
+      "perl(Digest::SHA)",
+      "perl(File::Basename)",
+      "perl(File::Compare)",
+      "perl(File::Copy)",
+      "perl(File::Find)",
+      "perl(File::Spec)",
+      "perl(FileHandle)",
+      "perl(IO::Handle)",
+      "perl(IO::Select)",
+      "perl(IO::Socket)",
+      "perl(POSIX)",
+      "perl(constant)",
+      "perl(strict)",
+      "unzip",
+      "zlib-devel"
+    ],
+    "Requires": [
+      "qpdf-libs = 11.10.1-1",
+      "qpdf-libs(x86-64) = 11.10.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/qpdf@11.10.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "bfa9e08341e50c015a699219895c2621a906319643bdc0b137bd37a635ea26e4",
+  "metadata_format": 2,
+  "package_dir": "qpdf",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/qpdf.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "qpdf-11.10.1.tar.gz",
+        "gost12": "bb5f3457b7ba9edf41bad6cb58905ffd99c6ae297bf0bfdf2268fdb73f308cc3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "qpdf-11.10.1.tar.gz",
+        "remote_url": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1.tar.gz",
+        "sha256": "defca435cf57d26f8a0619864841aa21f5469fddc6eb5662f62d8443021c069d",
+        "size": 19497326,
+        "token": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1.tar.gz",
+        "wanted": "qpdf-11.10.1.tar.gz"
+      },
+      {
+        "dst_name": "qpdf-11.10.1-doc.zip",
+        "gost12": "dc5f20a382b9c0e5d10fff98adf4597a26a208a272e91055ad23bf7589bcbe28",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "qpdf-11.10.1-doc.zip",
+        "remote_url": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1-doc.zip",
+        "sha256": "3fca7059d994d8dc9a11aefad6a6913e9ca98332f493d41e8e6b7ab29c9d2140",
+        "size": 16606254,
+        "token": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1-doc.zip",
+        "wanted": "qpdf-11.10.1-doc.zip"
+      },
+      {
+        "dst_name": "qpdf-relax.patch",
+        "gost12": "94dd8e606b634b7bcf66ffd9c0298e10463385ee513f21a8594c766ff531fe31",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "qpdf-relax.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/qpdf/raw/rawhide/f/qpdf-relax.patch",
+        "sha256": "c16c6866570e9ab52690a1b8694d6b50f0ff5051c22d2f5aed9890fd9d6feb8c",
+        "size": 5796,
+        "token": "https://src.fedoraproject.org/rpms/qpdf/raw/rawhide/f/qpdf-relax.patch",
+        "wanted": "qpdf-relax.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 2,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "11.10.1-1",
+    "gost12": "78a3af90e8aeee9a7bbef692ac36a31dcb0e0b9642bd313d83b29de11fa9b347",
+    "license": "Apache-2.0 OR Artistic-2.0",
+    "name_tag": "qpdf",
+    "preprocessed_sha256": "f50f17c08cd3b746dbe16b792c1579289a1785b66192b5639683aab1055e21e1",
+    "release": "1",
+    "sha256": "decd17c980da0b6ff1ead7dcd3eccf8f0f4dac1fae56a47b61754cb3a5f20853",
+    "summary": "qpdf library and tools for working with PDF files",
+    "url": "https://qpdf.sourceforge.io/",
+    "version": "11.10.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "qpdf/qpdf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "qpdf.sourceforge.io",
+      "src.fedoraproject.org"
+    ]
+  }
+}

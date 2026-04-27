@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 2,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "qpdf-11.10.1.tar.gz",
+      "gost12": "bb5f3457b7ba9edf41bad6cb58905ffd99c6ae297bf0bfdf2268fdb73f308cc3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "qpdf-11.10.1.tar.gz",
+      "remote_url": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1.tar.gz",
+      "sha256": "defca435cf57d26f8a0619864841aa21f5469fddc6eb5662f62d8443021c069d",
+      "size": 19497326,
+      "token": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1.tar.gz",
+      "wanted": "qpdf-11.10.1.tar.gz"
+    },
+    {
+      "dst_name": "qpdf-11.10.1-doc.zip",
+      "gost12": "dc5f20a382b9c0e5d10fff98adf4597a26a208a272e91055ad23bf7589bcbe28",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "qpdf-11.10.1-doc.zip",
+      "remote_url": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1-doc.zip",
+      "sha256": "3fca7059d994d8dc9a11aefad6a6913e9ca98332f493d41e8e6b7ab29c9d2140",
+      "size": 16606254,
+      "token": "https://github.com/qpdf/qpdf/releases/download/v11.10.1/qpdf-11.10.1-doc.zip",
+      "wanted": "qpdf-11.10.1-doc.zip"
+    },
+    {
+      "dst_name": "qpdf-relax.patch",
+      "gost12": "94dd8e606b634b7bcf66ffd9c0298e10463385ee513f21a8594c766ff531fe31",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "qpdf-relax.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/qpdf/raw/rawhide/f/qpdf-relax.patch",
+      "sha256": "c16c6866570e9ab52690a1b8694d6b50f0ff5051c22d2f5aed9890fd9d6feb8c",
+      "size": 5796,
+      "token": "https://src.fedoraproject.org/rpms/qpdf/raw/rawhide/f/qpdf-relax.patch",
+      "wanted": "qpdf-relax.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "qpdf",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "11.10.1-1",
+    "name": "qpdf",
+    "release": "1",
+    "version": "11.10.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "qpdf.spec",
+    "gost12": "78a3af90e8aeee9a7bbef692ac36a31dcb0e0b9642bd313d83b29de11fa9b347",
+    "preprocessed_sha256": "f50f17c08cd3b746dbe16b792c1579289a1785b66192b5639683aab1055e21e1",
+    "sha256": "decd17c980da0b6ff1ead7dcd3eccf8f0f4dac1fae56a47b61754cb3a5f20853"
+  }
+}
